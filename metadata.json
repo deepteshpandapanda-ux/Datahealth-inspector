@@ -1,0 +1,6 @@
+{
+  "name": "DataHealth Inspector",
+  "description": "A high-precision CSV data auditing tool that checks dataset health, missing values, duplicates, entropy, distribution, and outliers with an interactive feedback loop and AI-remediation prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
